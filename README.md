@@ -48,7 +48,7 @@ TourFlow/
 You need Node.js 18 and the [React Native Android environment](https://reactnative.dev/docs/environment-setup).
 
 1. Create a Firebase project, then turn on **Email/Password** sign-in and **Cloud Firestore**.
-2. Register an Android app with the package name `com.tourflow`, and replace `TourFlow/android/app/google-services.json` with your own file.
+2. Register an Android app with the package name `com.tourflow`, and save its `google-services.json` in `TourFlow/android/app/`.
 3. Install and run:
 
    ```bash
